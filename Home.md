@@ -10,7 +10,7 @@ The levels made by Lily Hayes are
 - Pyramid Puzzle (Level 1 LH)
 - Dangerous Quicksand (Level 2 LH)
 
-https://i.imgur.com/azBUGS6.jpg
+![](https://i.imgur.com/azBUGS6.jpg)
 
 
 
