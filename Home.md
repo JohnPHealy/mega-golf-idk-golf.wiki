@@ -1,4 +1,4 @@
-![](https://mufasaprime.files.wordpress.com/2015/01/desert.jpg) Welcome to the mega-golf-idk-golf wiki!
+
 
 These levels were made by Ciaran Honer and Lily Hayes
 
